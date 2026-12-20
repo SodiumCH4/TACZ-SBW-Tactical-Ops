@@ -1,0 +1,44 @@
+{
+  "loadouts": {
+    "uzi": {
+      "gun_id": "tacz:uzi",
+      "ammo_count": 32,
+      "fire_mode": "AUTO"
+    },
+    "ak47": {
+      "gun_id": "tacz:ak47",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "type_81_1": {
+      "gun_id": "tacz:type_81_1",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "sks_tactical": {
+      "gun_id": "tacz:sks_tactical",
+      "ammo_count": 20,
+      "fire_mode": "SEMI"
+    },
+    "ai_awp": {
+      "gun_id": "tacz:ai_awp",
+      "ammo_count": 10,
+      "fire_mode": "SEMI"
+    },
+    "db_short": {
+      "gun_id": "tacz:db_short",
+      "ammo_count": 2,
+      "fire_mode": "SEMI"
+    },
+    "db_long": {
+      "gun_id": "tacz:db_long",
+      "ammo_count": 2,
+      "fire_mode": "SEMI"
+    },
+    "rpg7": {
+      "gun_id": "tacz:rpg7",
+      "ammo_count": 1,
+      "fire_mode": "SEMI"
+    }
+  }
+}

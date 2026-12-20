@@ -1,0 +1,15 @@
+-proc:none
+-Xmaxerrs
+5000
+-d
+/tmp/x
+net/nekoyuni/SimpleEnemyMod/match/BombSiteZone.java
+net/nekoyuni/SimpleEnemyMod/match/MatchManager.java
+net/nekoyuni/SimpleEnemyMod/match/MatchSetupData.java
+net/nekoyuni/SimpleEnemyMod/match/ObjectiveZone.java
+net/nekoyuni/SimpleEnemyMod/match/SearchAndDestroyManager.java
+net/nekoyuni/SimpleEnemyMod/match/SectorZone.java
+net/nekoyuni/SimpleEnemyMod/match/SndDeathPolicy.java
+net/nekoyuni/SimpleEnemyMod/event/server/MatchEventHandler.java
+net/nekoyuni/SimpleEnemyMod/entity/unit/AbstractUnit.java
+net/nekoyuni/SimpleEnemyMod/compat/visceral/VisceralCompat.java

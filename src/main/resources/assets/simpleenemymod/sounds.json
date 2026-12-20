@@ -1,0 +1,139 @@
+{
+  "sound_us_unit_hurt":{
+    "subtitle": "subtitles.simpleenemymod.sound_us_unit_hurt",
+    "sounds": [
+      "simpleenemymod:entity/us_unit/sound_us_unit_hurt",
+      "simpleenemymod:entity/us_unit/sound_us_unit_hurt1"
+
+    ]
+  },
+  "sound_us_unit_death":{
+    "subtitle": "subtitles.simpleenemymod.sound_us_unit_death",
+    "sounds": [
+      "simpleenemymod:entity/us_unit/sound_us_unit_death",
+      "simpleenemymod:entity/us_unit/sound_us_unit_death1"
+
+    ]
+
+  },
+  "sound_us_unit_alert":{
+    "subtitle": "subtitles.simpleenemymod.sound_us_unit_alert",
+    "sounds": [
+      "simpleenemymod:entity/us_unit/sound_us_unit_alert",
+      "simpleenemymod:entity/us_unit/sound_us_unit_alert1",
+      "simpleenemymod:entity/us_unit/sound_us_unit_alert2"
+
+    ]
+
+  },
+  "sound_us_unit_warning":{
+    "subtitle": "subtitles.simpleenemymod.sound_us_unit_warning",
+    "sounds": [
+      "simpleenemymod:entity/us_unit/sound_us_unit_warning"
+
+    ]
+
+  },
+
+  "sound_ru_unit_death":{
+    "subtitle": "subtitles.simpleenemymod.sound_ru_unit_death",
+    "sounds": [
+      "simpleenemymod:entity/ru_unit/sound_ru_unit_death"
+
+    ]
+
+  },
+  "sound_ru_unit_hurt":{
+    "subtitle": "subtitles.simpleenemymod.sound_ru_unit_hurt",
+    "sounds": [
+      "simpleenemymod:entity/ru_unit/sound_ru_unit_hurt",
+      "simpleenemymod:entity/ru_unit/sound_ru_unit_hurt1",
+      "simpleenemymod:entity/ru_unit/sound_ru_unit_hurt2",
+      "simpleenemymod:entity/ru_unit/sound_ru_unit_hurt3",
+      "simpleenemymod:entity/ru_unit/sound_ru_unit_hurt4"
+
+    ]
+
+  },
+  "sound_ru_unit_alert":{
+    "subtitle": "subtitles.simpleenemymod.sound_ru_unit_alert",
+    "sounds": [
+      "simpleenemymod:entity/ru_unit/sound_ru_unit_alert",
+      "simpleenemymod:entity/ru_unit/sound_ru_unit_alert1",
+      "simpleenemymod:entity/ru_unit/sound_ru_unit_alert2",
+      "simpleenemymod:entity/ru_unit/sound_ru_unit_alert3",
+      "simpleenemymod:entity/ru_unit/sound_ru_unit_alert4"
+
+    ]
+
+  },
+  "sound_bullet_impact":{
+    "subtitle": "subtitles.simpleenemymod.sound_bullet_impact",
+    "sounds": [
+      "simpleenemymod:bullet/sound_bullet_impact1",
+      "simpleenemymod:bullet/sound_bullet_impact2",
+      "simpleenemymod:bullet/sound_bullet_impact3",
+      "simpleenemymod:bullet/sound_bullet_impact4",
+      "simpleenemymod:bullet/sound_bullet_impact5",
+      "simpleenemymod:bullet/sound_bullet_impact6"
+    ]
+
+  },
+  "snd_bomb_siren": {
+    "subtitle": "subtitles.simpleenemymod.snd_bomb_siren",
+    "sounds": [
+      {
+        "name": "simpleenemymod:snd/eows612",
+        "stream": true
+      }
+    ]
+  },
+  "radio_us_contact": {
+    "sounds": ["simpleenemymod:radio/us/contact/us_21_contact_front", "simpleenemymod:radio/us/contact/us_22_enemy_spotted"]
+  },
+  "radio_ru_contact": {
+    "sounds": ["simpleenemymod:radio/ru/contact/ru_01_contact", "simpleenemymod:radio/ru/contact/ru_02_enemy_spotted"]
+  },
+  "radio_us_support": {
+    "sounds": ["simpleenemymod:radio/us/support/us_23_cover_me_moving", "simpleenemymod:radio/us/support/us_29_taking_fire", "simpleenemymod:radio/us/support/us_30_request_backup"]
+  },
+  "radio_ru_support": {
+    "sounds": ["simpleenemymod:radio/ru/support/ru_03_cover_me", "simpleenemymod:radio/ru/support/ru_09_under_attack", "simpleenemymod:radio/ru/support/ru_10_need_support"]
+  },
+  "radio_us_flank": {
+    "sounds": ["simpleenemymod:radio/us/flank/us_36_on_me_move", "simpleenemymod:radio/us/flank/us_39_push_forward"]
+  },
+  "radio_ru_flank": {
+    "sounds": ["simpleenemymod:radio/ru/flank/ru_16_follow_me", "simpleenemymod:radio/ru/flank/ru_19_keep_advancing"]
+  },
+  "radio_us_hold": {
+    "sounds": ["simpleenemymod:radio/us/hold/us_27_hold_position"]
+  },
+  "radio_ru_hold": {
+    "sounds": ["simpleenemymod:radio/ru/hold/ru_07_hold_position"]
+  },
+  "radio_us_advance": {
+    "sounds": ["simpleenemymod:radio/us/advance/us_28_move_up", "simpleenemymod:radio/us/advance/us_36_on_me_move", "simpleenemymod:radio/us/advance/us_39_push_forward"]
+  },
+  "radio_ru_advance": {
+    "sounds": ["simpleenemymod:radio/ru/advance/ru_08_advance", "simpleenemymod:radio/ru/advance/ru_16_follow_me", "simpleenemymod:radio/ru/advance/ru_19_keep_advancing"]
+  },
+  "radio_us_objective": {
+    "sounds": ["simpleenemymod:radio/us/objective/us_35_clear_area"]
+  },
+  "radio_ru_objective": {
+    "sounds": ["simpleenemymod:radio/ru/objective/ru_15_clear_area"]
+  },
+  "radio_us_sniper": {
+    "sounds": ["simpleenemymod:radio/us/sniper/us_33_sniper_heads_down"]
+  },
+  "radio_ru_sniper": {
+    "sounds": ["simpleenemymod:radio/ru/sniper/ru_13_sniper"]
+  },
+  "radio_us_wounded": {
+    "sounds": ["simpleenemymod:radio/us/wounded/us_32_im_hit_medic"]
+  },
+  "radio_ru_wounded": {
+    "sounds": ["simpleenemymod:radio/ru/wounded/ru_12_wounded"]
+  }
+}

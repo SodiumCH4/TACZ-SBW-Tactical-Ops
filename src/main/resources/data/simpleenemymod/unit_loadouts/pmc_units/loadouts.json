@@ -1,0 +1,49 @@
+{
+  "loadouts": {
+    "ump45": {
+      "gun_id": "tacz:ump45",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "vector45": {
+      "gun_id": "tacz:vector45",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "hk416d": {
+      "gun_id": "tacz:hk416d",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "g36k": {
+      "gun_id": "tacz:g36k",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "sks_tactical": {
+      "gun_id": "tacz:sks_tactical",
+      "ammo_count": 20,
+      "fire_mode": "SEMI"
+    },
+    "m700": {
+      "gun_id": "tacz:m700",
+      "ammo_count": 10,
+      "fire_mode": "SEMI"
+    },
+    "aa12": {
+      "gun_id": "tacz:aa12",
+      "ammo_count": 20,
+      "fire_mode": "AUTO"
+    },
+    "m249": {
+      "gun_id": "tacz:m249",
+      "ammo_count": 75,
+      "fire_mode": "AUTO"
+    },
+    "minigun": {
+      "gun_id": "tacz:minigun",
+      "ammo_count": 100,
+      "fire_mode": "AUTO"
+    }
+  }
+}

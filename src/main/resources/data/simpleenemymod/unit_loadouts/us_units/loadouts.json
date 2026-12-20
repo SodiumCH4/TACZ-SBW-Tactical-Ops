@@ -1,0 +1,99 @@
+{
+  "loadouts": {
+    "hk_mp5a5": {
+      "gun_id": "tacz:hk_mp5a5",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "vector45": {
+      "gun_id": "tacz:vector45",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "ump45": {
+      "gun_id": "tacz:ump45",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "m4a1": {
+      "gun_id": "tacz:m4a1",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "m16a1": {
+      "gun_id": "tacz:m16a1",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "m16a4": {
+      "gun_id": "tacz:m16a4",
+      "ammo_count": 30,
+      "fire_mode": "SEMI"
+    },
+    "hk416d": {
+      "gun_id": "tacz:hk416d",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "g36k": {
+      "gun_id": "tacz:g36k",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "aug": {
+      "gun_id": "tacz:aug",
+      "ammo_count": 30,
+      "fire_mode": "AUTO"
+    },
+    "scar_h": {
+      "gun_id": "tacz:scar_h",
+      "ammo_count": 30,
+      "fire_mode": "SEMI"
+    },
+    "spr15hb": {
+      "gun_id": "tacz:spr15hb",
+      "ammo_count": 30,
+      "fire_mode": "SEMI"
+    },
+    "fn_fal": {
+      "gun_id": "tacz:fn_fal",
+      "ammo_count": 30,
+      "fire_mode": "SEMI"
+    },
+    "mk14": {
+      "gun_id": "tacz:mk14",
+      "ammo_count": 30,
+      "fire_mode": "SEMI"
+    },
+    "m700": {
+      "gun_id": "tacz:m700",
+      "ammo_count": 10,
+      "fire_mode": "SEMI"
+    },
+    "m107": {
+      "gun_id": "tacz:m107",
+      "ammo_count": 10,
+      "fire_mode": "SEMI"
+    },
+    "m870": {
+      "gun_id": "tacz:m870",
+      "ammo_count": 8,
+      "fire_mode": "SEMI"
+    },
+    "aa12": {
+      "gun_id": "tacz:aa12",
+      "ammo_count": 20,
+      "fire_mode": "AUTO"
+    },
+    "m249": {
+      "gun_id": "tacz:m249",
+      "ammo_count": 75,
+      "fire_mode": "AUTO"
+    },
+    "minigun": {
+      "gun_id": "tacz:minigun",
+      "ammo_count": 100,
+      "fire_mode": "AUTO"
+    }
+  }
+}

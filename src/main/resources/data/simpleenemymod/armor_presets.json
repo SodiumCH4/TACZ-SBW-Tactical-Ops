@@ -1,0 +1,299 @@
+{
+  "Civilian": {
+    "Civilian / Militia": {
+      "chest": "brimm:civilian",
+      "head": "brimm:civilian_h",
+      "feet": "brimm:civilian_b"
+    },
+    "Civilian Medic": {
+      "chest": "brimm:civilian_medic",
+      "head": "brimm:civilian_medic_h",
+      "legs": "brimm:civilian_medic_p",
+      "feet": "brimm:civilian_medic_b"
+    },
+    "Press": {
+      "chest": "brimm:press",
+      "head": "brimm:press_h",
+      "feet": "brimm:press_b"
+    },
+    "Maid": {
+      "chest": "brimm:maid",
+      "head": "brimm:maid_h",
+      "feet": "brimm:maid_b"
+    },
+    "Cap": {
+      "head": "brimm:cap_h"
+    },
+    "Pakol": {
+      "head": "brimm:pakol_h"
+    },
+    "Cossack Red": {
+      "head": "brimm:cossack_red_h"
+    },
+    "Cossack Blue": {
+      "head": "brimm:cossack_blue_h"
+    },
+    "Civilian Kneepads": {
+      "legs": "brimm:civilian_kneepads_p"
+    }
+  },
+  "Military": {
+    "Modular Plate Carrier": {
+      "chest": "brimm:base",
+      "legs": "brimm:base_p",
+      "feet": "brimm:base_b"
+    },
+    "Infantry": {
+      "chest": "brimm:infantry",
+      "head": "brimm:infantry_h"
+    },
+    "Us": {
+      "chest": "brimm:us",
+      "head": "brimm:us_h",
+      "legs": "brimm:us_p",
+      "feet": "brimm:us_b"
+    },
+    "Ukrainian": {
+      "chest": "brimm:ukrainian",
+      "head": "brimm:ukrainian_h",
+      "legs": "brimm:ukrainian_p",
+      "feet": "brimm:ukrainian_b"
+    },
+    "Osprey": {
+      "chest": "brimm:osprey",
+      "head": "brimm:osprey_h",
+      "legs": "brimm:osprey_p",
+      "feet": "brimm:osprey_b"
+    },
+    "Ratnik": {
+      "chest": "brimm:ratnik",
+      "head": "brimm:six_b_four_seven_dark_h",
+      "legs": "brimm:ratnik_basic_p",
+      "feet": "brimm:ratnik_b"
+    },
+    "Vietnamese Basic": {
+      "chest": "brimm:vietnamese_basic",
+      "head": "brimm:vietnamese_basic_h"
+    },
+    "Defender": {
+      "chest": "brimm:defender",
+      "legs": "brimm:defender_p",
+      "feet": "brimm:defender_b"
+    },
+    "Mobilized Ukrainian": {
+      "chest": "brimm:ukrainian_mobilized",
+      "head": "brimm:ukrainian_mobilized_h",
+      "legs": "brimm:ukrainian_mobilized_p",
+      "feet": "brimm:ukrainian_mobilized_b"
+    },
+    "Defender III": {
+      "chest": "brimm:defender_iii"
+    },
+    "Mobilized US Army": {
+      "chest": "brimm:us_mobilized",
+      "head": "brimm:us_mobilized_h",
+      "legs": "brimm:us_mobilized_p",
+      "feet": "brimm:us_mobilized_b"
+    },
+    "Nato": {
+      "chest": "brimm:nato",
+      "head": "brimm:nato_h"
+    },
+    "Nato Ii": {
+      "chest": "brimm:nato_ii"
+    },
+    "Mobilized Ratnik": {
+      "chest": "brimm:ratnik_mobilized",
+      "head": "brimm:ratnik_mobilized_h",
+      "legs": "brimm:ratnik_mobilized_p",
+      "feet": "brimm:ratnik_mobilized_b"
+    },
+    "Atleti": {
+      "chest": "brimm:atleti"
+    },
+    "Assault": {
+      "chest": "brimm:assault",
+      "head": "brimm:assault_h"
+    },
+    "Pmc": {
+      "chest": "brimm:pmc",
+      "head": "brimm:pmc_h"
+    },
+    "Veteran Ratnik": {
+      "chest": "brimm:veteran_ratnik",
+      "head": "brimm:ratnik_veteran_h",
+      "legs": "brimm:ratnik_veteran_p",
+      "feet": "brimm:ratnik_veteran_b"
+    },
+    "Hazard Kit": {
+      "chest": "brimm:hazard_kit",
+      "head": "brimm:hazard_kit_h",
+      "legs": "brimm:hazard_kit_p",
+      "feet": "brimm:hazard_kit_b"
+    },
+    "US Veteran (Marine Raiders)": {
+      "chest": "brimm:us_veteran",
+      "head": "brimm:us_veteran_h",
+      "legs": "brimm:us_veteran_p",
+      "feet": "brimm:us_veteran_b"
+    },
+    "Veteran Ukrainian": {
+      "chest": "brimm:ukrainian_veteran",
+      "head": "brimm:ukrainian_veteran_h",
+      "legs": "brimm:ukrainian_veteran_p",
+      "feet": "brimm:ukrainian_veteran_b"
+    },
+    "SOBR": {
+      "chest": "brimm:sobr_kit",
+      "head": "brimm:sobr_kit_h",
+      "legs": "brimm:sobr_kit_p",
+      "feet": "brimm:sobr_kit_b"
+    },
+    "Cqb Kit": {
+      "chest": "brimm:cqb_kit",
+      "head": "brimm:cqb_kit_h",
+      "legs": "brimm:cqb_kit_p",
+      "feet": "brimm:cqb_kit_b"
+    },
+    "Spn": {
+      "chest": "brimm:spn"
+    },
+    "Veteran Ratnik (Alternate Vest)": {
+      "chest": "brimm:ratnik_veteran"
+    },
+    "Horse": {
+      "chest": "brimm:horse"
+    },
+    "Guard": {
+      "chest": "brimm:guard"
+    },
+    "Marine": {
+      "chest": "brimm:marine"
+    },
+    "Tmspmg": {
+      "chest": "brimm:tmspmg",
+      "head": "brimm:tmspmg_h",
+      "legs": "brimm:tmspmg_p",
+      "feet": "brimm:tmspmg_b"
+    },
+    "Berserk": {
+      "chest": "brimm:berserk",
+      "head": "brimm:berserk_h",
+      "legs": "brimm:berserk_p",
+      "feet": "brimm:berserk_b"
+    },
+    "Vanderer": {
+      "chest": "brimm:vanderer",
+      "head": "brimm:vanderer_h"
+    },
+    "Bydlovka": {
+      "chest": "brimm:bydlovka",
+      "head": "brimm:bydlovka_h",
+      "legs": "brimm:bydlovka_p",
+      "feet": "brimm:bydlovka_b"
+    },
+    "Concord": {
+      "chest": "brimm:concord",
+      "head": "brimm:concord_h",
+      "legs": "brimm:concord_p",
+      "feet": "brimm:concord_b"
+    },
+    "Taro": {
+      "chest": "brimm:taro",
+      "head": "brimm:taro_h",
+      "legs": "brimm:taro_p",
+      "feet": "brimm:taro_b"
+    },
+    "Medic": {
+      "chest": "brimm:medic",
+      "head": "brimm:medic_h"
+    },
+    "Killa": {
+      "chest": "brimm:killa",
+      "head": "brimm:killa_h"
+    },
+    "Saper": {
+      "chest": "brimm:saper",
+      "head": "brimm:saper_h"
+    },
+    "Ratnik Advance": {
+      "chest": "brimm:ratnik_advance"
+    },
+    "Ghost": {
+      "chest": "brimm:ghost",
+      "head": "brimm:ghost_h",
+      "legs": "brimm:ghost_p",
+      "feet": "brimm:ghost_b"
+    },
+    "Special Forces": {
+      "head": "brimm:base_h"
+    },
+    "Zch": {
+      "head": "brimm:zch_h"
+    },
+    "TSh-4 Forest Green": {
+      "head": "brimm:tshfour_green_h"
+    },
+    "Zabralo": {
+      "head": "brimm:zabralo_h"
+    },
+    "Airframe": {
+      "head": "brimm:airframe_h"
+    },
+    "TSh-4 Ground Crew": {
+      "head": "brimm:tshfour_h"
+    },
+    "Gasmask": {
+      "head": "brimm:gasmask_h"
+    },
+    "Gasmask Alt": {
+      "head": "brimm:gasmask_alt_h"
+    },
+    "Gpnvg": {
+      "head": "brimm:gpnvg_h"
+    },
+    "Veteran 6B47": {
+      "head": "brimm:six_b_four_seven_h"
+    },
+    "Mobilized Defender": {
+      "legs": "brimm:defender_mobilized_p",
+      "feet": "brimm:defender_mobilized_b"
+    },
+    "Generic Urban": {
+      "legs": "brimm:generic_urban_p",
+      "feet": "brimm:generic_urban_b"
+    },
+    "Generic Dark Tan": {
+      "legs": "brimm:generic_dark_tan_p",
+      "feet": "brimm:generic_dark_tan_b"
+    },
+    "Generic Brown": {
+      "legs": "brimm:generic_brown_p",
+      "feet": "brimm:generic_brown_b"
+    },
+    "Generic Light Tan": {
+      "legs": "brimm:generic_light_tan_p",
+      "feet": "brimm:generic_light_tan_b"
+    }
+  },
+  "Police": {
+    "American Police": {
+      "chest": "brimm:a_police",
+      "head": "brimm:a_police_h",
+      "legs": "brimm:a_police_p",
+      "feet": "brimm:a_police_b"
+    },
+    "Russian Police": {
+      "chest": "brimm:r_police",
+      "head": "brimm:r_police_h",
+      "legs": "brimm:r_police_p",
+      "feet": "brimm:r_police_b"
+    },
+    "SWAT": {
+      "chest": "brimm:swat_kit",
+      "head": "brimm:swat_kit_h",
+      "legs": "brimm:swat_kit_p",
+      "feet": "brimm:swat_kit_b"
+    }
+  }
+}

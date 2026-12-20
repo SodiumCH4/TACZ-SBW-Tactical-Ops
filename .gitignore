@@ -1,0 +1,17 @@
+# Gradle & build outputs
+.gradle/
+build/
+bin/
+out/
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local backups / logs
+*.backup*
+*.log
+hs_err_pid*.log
