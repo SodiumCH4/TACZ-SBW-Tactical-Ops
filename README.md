@@ -11,7 +11,7 @@ Tactical Ops is a tactical military-combat derivative of **TaCZ: Simple Enemy**.
 The project currently includes **Team Deathmatch, Search & Destroy (Plant the Bomb), Objective / Capture the Objective, and Breakthrough**. It is intended to turn Minecraft into a large-scale tactical combat experience.
 
 > [!WARNING]
-> **This project is still in beta and is actively being developed.** Features may be incomplete, unstable, or change without notice. Bugs, crashes, unexpected AI behavior, and compatibility problems may occur. **Breakthrough mode is especially experimental and may break or fail to complete correctly.** Back up your worlds before testing, and do not use important worlds for matches.
+> **This project is still in beta and is actively being developed.** Features may be incomplete, unstable, or change without notice. Bugs, crashes, unexpected AI behavior, and compatibility problems may occur. **BREAKTHROUGH MODE IS BUGGY AND SHOULD NOT BE USED.** It is currently broken/unstable and may fail during its scripted sequences or prevent a match from completing. Do not select Breakthrough for normal gameplay; use Team Deathmatch, Search & Destroy, or Objective instead. Back up your worlds before testing any beta features.
 
 ## Important: Original Mod and Attribution
 
@@ -56,7 +56,7 @@ Tactical Ops includes several operator-configured match modes:
 - **Team Deathmatch (TDM):** team-versus-team combat with configurable kill limits and respawns.
 - **Search & Destroy (S&D / Plant the Bomb):** attackers plant and defend a bomb while defenders attempt to stop or defuse it. There are no respawns during a round.
 - **Objective / Capture the Objective:** teams fight to capture and control map sectors. Capturing sectors affects the attackers' ticket count.
-- **Breakthrough:** an experimental multi-stage mode involving an air-support sequence, helicopter insertion, and an attack on a bomb objective. This mode is still highly experimental.
+- **Breakthrough:** an unfinished multi-stage mode involving air support, helicopter insertion, and a bomb objective. **This mode is currently buggy and is not recommended for use. Avoid selecting it.**
 
 Match setup and operator commands are described below.
 
@@ -65,15 +65,18 @@ Match setup and operator commands are described below.
 | Requirement | Purpose |
 |---|---|
 | Minecraft Forge **1.20.1** | Required mod loader |
-| TaCZ | Required firearm framework and weapon support |
-| **SuperbWarfare** | Required for Tactical Ops vehicle support and related vehicle features |
-| **Brimm's Armor** | Required for the intended armor sets and armor integration |
+| [TaCZ: Timeless and Classics Zero](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero) | Required firearm framework and weapon support |
+| [Superb Warfare (SBW)](https://www.curseforge.com/minecraft/mc-mods/superb-warfare) | Required for Tactical Ops vehicle support and related vehicle features |
+| [Brimm Armors: Tactical Military Armors](https://www.curseforge.com/minecraft/mc-mods/brimm-armors-tactical-military-armors) | Required for the intended armor sets and armor integration |
 | Cloth Config (recommended) | Configuration interface support |
 
 Use compatible versions of these mods. The exact required versions may change between releases; check the project's CurseForge files and release notes.
 
-> **Vehicle support:** Install SuperbWarfare if you want to use vehicles in matches.  
-> **Armor support:** Install Brimm's Armor for the armor content and presets.
+> **These mods are required for the intended Tactical Ops experience.** Install compatible versions of TaCZ, Superb Warfare, and Brimm Armors.
+>
+> - **TaCZ** provides the firearm framework.
+> - **Superb Warfare (SBW)** provides vehicle support.
+> - **Brimm Armors** provides the intended military armor content and presets.
 
 ## Quick Start
 
@@ -205,7 +208,7 @@ Check setup and phase information:
 /df breakthrough status
 ```
 
-Start the match with `/df mode breakthrough` and `/df match start`. The mode currently uses scripted aircraft and helicopter sequences, NPC insertion, and the existing Search & Destroy bomb logic. Its systems are experimental and may fail; expect bugs.
+Start the match with `/df mode breakthrough` and `/df match start`. The mode currently uses scripted aircraft and helicopter sequences, NPC insertion, and the existing Search & Destroy bomb logic. **WARNING: Breakthrough is currently buggy and should not be used.** Its scripted sequences may fail, behave unpredictably, or prevent the match from completing. This mode is included for testing/development only; choose TDM, S&D, or Objective for normal play.
 
 ### 4. Select the arena restoration region
 
